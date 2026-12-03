@@ -1,6 +1,6 @@
 /* ===== Store settings (change here) ===== */
 const STORE = {
-  name: "BARBER STORE",          // store name: change when you have it
+  name: "AHMAD.STOR",          // store name: change when you have it
   whatsapp: "34672890115",       // WhatsApp number that receives orders (country code, no +)
   currency: "درهم",
 };
